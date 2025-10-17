@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Recycler_View</string>
+    <string name="team_logo_description">Team Logo</string>
+    <string name="details_button_text">Details</string>
+    <string name="city_details">City: %s</string>
+    <string name="foundation_year_details">Founded: %d</string>
+    <string name="league_titles_details">League Titles: %d</string>
+</resources>
